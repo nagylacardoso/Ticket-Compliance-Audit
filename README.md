@@ -1,9 +1,8 @@
 # Ticket Compliance Audit
-A demonstration of a call-to-ticket compliance auditing workflow using fictional data.
+A demonstration of a call-to-ticket compliance auditing workflow using fictional data. IT ticket compliance audit project focused on verifying that agents create corresponding ServiceNow tickets for all customer calls recorded in Talkdesk, using data reconciliation and PDF reporting.
 Ticket Compliance Audit Project
 
 Project Overview
-
 This project demonstrates an IT ticket compliance auditing workflow using fictional data from Talkdesk and ServiceNow.
 The goal is to consolidate call records and ticket information, perform compliance checks, identify discrepancies, and generate a final PDF audit report.
 
