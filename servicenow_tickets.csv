@@ -1,0 +1,9 @@
+record_id,ticket_number,created_time_utc,state,priority,category,short_description,source_call_id
+SNOW-0001,INC1001001,2026-10-04T09:18:00Z,Resolved,3,Billing,Payment inquiry,TD-2026-1001
+SNOW-0002,INC1001002,2026-10-04T10:02:00Z,In Progress,2,Technical,Device reboot issue,TD-2026-1002
+SNOW-0003,INC1001003,2026-10-04T11:10:00Z,Resolved,3,Billing,Invoice address correction,TD-2026-1004
+SNOW-0004,INC1001004,2026-10-04T11:49:00Z,Resolved,3,Technical,Software access request,TD-2026-1005
+SNOW-0005,INC1001005,2026-10-04T14:35:00Z,Resolved,2,Billing,Duplicate charge review,TD-2026-1007
+SNOW-0006,INC1001006,2026-10-04T15:08:00Z,Resolved,3,Technical,Shipment tracking request,TD-2026-1008
+SNOW-0007,INC1001007,2026-10-04T15:54:00Z,In Progress,2,Account,Account lockout,TD-2026-1009
+SNOW-0008,INC1001008,2026-10-04T16:29:00Z,Resolved,3,Returns,Return label request,TD-2026-1010
